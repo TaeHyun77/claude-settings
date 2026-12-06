@@ -50,7 +50,7 @@ Jira의 `Subtask`(계층 -1) 타입을 쓰지 않습니다. **보드에 카드�
 
 - `issueTypeName`: hierarchyLevel 0 타입 (보통 `작업`)
 - `parent`: 에픽의 이슈 키
-- `summary`: 설계 문서의 Subtask 제목 (`<타입> <한글 설명>` 형식 그대로)
+- `summary`: 설계 문서의 Subtask 제목 (`<타입>: <한글 설명>` 형식 그대로)
 - `additional_fields`: `{"labels": ["phase-1"]}` 형태로 Phase 라벨
 - `description`: 변경 범위, 리뷰 포인트, 예상 규모
 
@@ -89,7 +89,7 @@ Phase 라벨과 Blocks 링크는 같은 정보를 다르게 표현한 것입니�
 - 각 이슈 키와 제목
 - 실패한 항목이 있으면 무엇이 왜 실패했는지
 
-브랜치를 팔 때 쓸 이름도 함께 제시합니다. `rules/commit.md`의 브랜치 규칙에 이슈 키를 넣은 형태입니다.
+브랜치를 팔 때 쓸 이름도 함께 제시합니다. `rules/git-workflow.md`의 브랜치 규칙에 이슈 키를 넣은 형태입니다.
 
 ```
 feat/TEST-12-review-comment-formatter
@@ -98,7 +98,7 @@ feat/TEST-12-review-comment-formatter
 PR 제목도 함께 제시합니다.
 
 ```
-TEST-12 feat 리뷰 결과 코멘트 포맷터 추가
+TEST-12 리뷰 결과 코멘트 포맷터 추가
 ```
 
 ---

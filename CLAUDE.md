@@ -37,15 +37,15 @@
 
 @rules/comment.md
 
-## 패턴
+## Spring 컨벤션
 
-@rules/pattern.md
+@rules/spring-convention.md
 
 ## 에러 핸들링
 
 @rules/errorHandler.md
 
-## 커밋 규칙
+## Git 작업 규칙
 
 @rules/git-workflow.md
 
